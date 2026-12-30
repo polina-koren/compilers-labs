@@ -1,0 +1,6 @@
+/mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build/CMakeFiles/1_mark_and_sweep.dir
+/mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build/CMakeFiles/2_copying_gc.dir
+/mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build/CMakeFiles/3_generational_gc.dir
+/mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build/CMakeFiles/test.dir
+/mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build/CMakeFiles/edit_cache.dir
+/mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/1_mark_and_sweep.dir/1_mark_and_sweep_gc_c.cpp.o -o 1_mark_and_sweep 

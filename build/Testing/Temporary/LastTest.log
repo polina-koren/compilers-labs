@@ -1,0 +1,63 @@
+Start testing: Dec 31 00:47 MSK
+----------------------------------------------------------
+1/3 Testing: 1_MarkAndSweep
+1/3 Test: 1_MarkAndSweep
+Command: "/mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build/1_mark_and_sweep"
+Directory: /mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build
+"1_MarkAndSweep" start time: Dec 31 00:47 MSK
+Output:
+----------------------------------------------------------
+=== Тестирование Этапа 1: Mark-and-Sweep (C++) ===
+Объектов в куче до сборки: 6
+Освобождено объектов: 3
+Объектов в куче после сборки: 3
+Все тесты Этапа 1 успешно пройдены!
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"1_MarkAndSweep" end time: Dec 31 00:47 MSK
+"1_MarkAndSweep" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: 2_CopyingGC
+2/3 Test: 2_CopyingGC
+Command: "/mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build/2_copying_gc"
+Directory: /mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build
+"2_CopyingGC" start time: Dec 31 00:47 MSK
+Output:
+----------------------------------------------------------
+=== Тестирование Этапа 2: Copying GC / Cheney (C++) ===
+Занято в from-space до сборки: 6/6
+Выжило после сборки: 4/6
+Успешно поймана ожидаемая ошибка переполнения: Ошибка выделения памяти: куча полностью заполнена.
+Все тесты Этапа 2 успешно пройдены!
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"2_CopyingGC" end time: Dec 31 00:47 MSK
+"2_CopyingGC" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: 3_GenerationalGC
+3/3 Test: 3_GenerationalGC
+Command: "/mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build/3_generational_gc"
+Directory: /mnt/c/D/ITMO/5 семестр/Компиляторы/Labs/build
+"3_GenerationalGC" start time: Dec 31 00:47 MSK
+Output:
+----------------------------------------------------------
+=== Тестирование Этапа 3: Generational GC (C++) ===
+Minor GC: 2, Продвинуто в old: 1, В old_gen: 1
+Major GC освободил старых объектов: 2
+Осталось в old_gen: 1
+Все тесты Этапа 3 успешно пройдены!
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"3_GenerationalGC" end time: Dec 31 00:47 MSK
+"3_GenerationalGC" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 31 00:47 MSK

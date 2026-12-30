@@ -1,0 +1,4 @@
+1_MarkAndSweep 1 0.00966391
+2_CopyingGC 1 0.0103673
+3_GenerationalGC 1 0.00887266
+---

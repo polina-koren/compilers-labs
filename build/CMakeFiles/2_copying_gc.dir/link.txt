@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/2_copying_gc.dir/2_copying_gc_cheney_c.cpp.o -o 2_copying_gc 

@@ -1,0 +1,60 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (Aide modded by Иван Тимашков)
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA-256-Digest: 0ZIxDqexQ95ajH21grjD8c4I3RGLkbRUsoZjcIK+OF4=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher_round.png
+SHA-256-Digest: QrP48qDSYAFkTLwdeafmjxYxkwOH/xnnVTZBPauS8bc=
+
+Name: AndroidManifest.xml
+SHA-256-Digest: /S+pYs7T20HHil4kynL/ot1H4zu7QDdN5DJOeJArIC4=
+
+Name: res/layout/main.xml
+SHA-256-Digest: HJIHQBkEUfikGSKQ6ZBY8+9Pc2FWWHhi+FYdxbNAY/Y=
+
+Name: res/mipmap-mdpi-v4/ic_launcher_round.png
+SHA-256-Digest: nMQvmUpV37Sa/RhBt5E5GsvEHuKC0Shw7R8JEQKrUx4=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA-256-Digest: DhcVtx+aXPBvI10NPvV2u/q43dE5dGzLfosRTcPwEpI=
+
+Name: res/drawable/ic_launcher_background.xml
+SHA-256-Digest: HrvPJLKHi/uRP+pqE6v51GkWscIgVkA3VMD4gheYxG0=
+
+Name: res/mipmap-anydpi-v26/ic_launcher_round.xml
+SHA-256-Digest: RXDhEZyXQ6Y6fHtf0eaHW8jnjvwsMfIvny0hn97rAFM=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA-256-Digest: L+x9tDFvq2sf+S0ElCPncqKXqruhvwBT+HrrPCke7B4=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: u/yzkOo9vNI8K6aYEdmebaQiU6bnbShHkdl2OXgh79M=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher_round.png
+SHA-256-Digest: G97U1mR76kZ/BLug76TSFQUXKOHnVYEAQXy4o2Afbt0=
+
+Name: res/mipmap-hdpi-v4/ic_launcher_round.png
+SHA-256-Digest: KNVQ50r7LefEbma5xigbaKuQkd9//L/vBYPoVDpnmwc=
+
+Name: resources.arsc
+SHA-256-Digest: ybWQy1ZGnEuQ69qyIVB+1/FydLq/ZHQm5lLabmL2UoA=
+
+Name: classes.dex
+SHA-256-Digest: XvBdyw4Xi01TROOijYvNKE9SLVrua3LxpnP9SSYVZsk=
+
+Name: res/drawable-v24/ic_launcher_foreground_1.xml
+SHA-256-Digest: hujguDtmMFz2cRtWeuzDOyZ16v40Ko2y1XFQ4NrMZVo=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher_round.png
+SHA-256-Digest: 7BNEa9yDOXaXqGBEjdyG5UTIue/rJS/17C+3dLOEjCM=
+
+Name: res/drawable-v24/ic_launcher_foreground.xml
+SHA-256-Digest: sKCiFZESEQ4P/PtSpOL3NSUBDPY17NAB5pkLePuskNk=
+
+Name: res/mipmap-anydpi-v26/ic_launcher.xml
+SHA-256-Digest: RXDhEZyXQ6Y6fHtf0eaHW8jnjvwsMfIvny0hn97rAFM=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA-256-Digest: 4o47iLqnknDr7SW0mhfCICT+kn5cSqoI992Es0XQJbU=
+
