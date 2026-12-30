@@ -1,6 +1,7 @@
 main.cpp
 CMakeLists.txt
 
+build/
 .venv/
 cmake-build-debug/
 .idea/
